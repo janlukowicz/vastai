@@ -19,4 +19,4 @@ cd immich/machine-learning
 uv venv .venv --python 3.12
 source .venv/bin/activate
 uv sync --extra cuda --no-dev
-python -m immich_ml
+python -m immich_ml  > ./immich-ml.log 2>&1
